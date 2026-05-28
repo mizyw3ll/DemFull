@@ -1,0 +1,106 @@
+﻿<Window x:Class="Rubkin13.CrudProductWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Rubkin13"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Style="{StaticResource Windows}"
+        Title="Продукты"
+        Height="800"
+        Width="700">
+    <Grid Margin="20 10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Name="TitleText"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center"/>
+
+        <ScrollViewer Grid.Row="1">
+            <StackPanel>
+                <TextBlock Name="IdText"
+                       Text="Id"
+                       Visibility="Collapsed"/>
+
+                <TextBox Name="IdTextBox"
+                     IsReadOnly="True"
+                     Visibility="Collapsed"/>
+
+                <TextBlock Text="Артикул"/>
+                <TextBox Name="ArticleTextBox"
+                         MaxLength="6"/>
+
+                <TextBlock Text="Фото"/>
+                <Image Name="PhotoImg"
+                       Height="100"
+                       Width="100"
+                       Margin="0 10"/>
+                <Button Name="AddPhoto"
+                        Margin="0 10"
+                        Content="Выбрать фото"
+                        HorizontalAlignment="Center"
+                        Click="AddPhoto_Click"/>
+
+                <TextBlock Text="Наименование"/>
+                <TextBox Name="NameTextBox"
+                         MaxLength="70"/>
+
+                <TextBlock Text="Цена"/>
+                <TextBox Name="PriceTextBox"/>
+
+                <TextBlock Text="Единица измерения"/>
+                <ComboBox Name="UnitComboBox"/>
+
+                <TextBlock Text="Поставщик"/>
+                <ComboBox Name="SupplierComboBox"/>
+
+                <TextBlock Text="Производитель"/>
+                <ComboBox Name="ProdcuerComboBox"/>
+
+                <TextBlock Text="Категория"/>
+                <ComboBox Name="CategoryComboBox"/>
+
+                <TextBlock Text="Скидка"/>
+                <TextBox Name="DiscountTextBox"
+                         MaxLength="6"/>
+
+                <TextBlock Text="Количество на складе"/>
+                <TextBox Name="AmountInStockTextBox"/>
+
+                <TextBlock Text="Описание"/>
+                <TextBox Name="DescriptionTextBox"
+                         MaxLength="500"
+                         Height="100"/>
+
+            </StackPanel>
+        </ScrollViewer>
+
+
+        <Button Name="BackButton"
+                Grid.Row="3"
+                Content="Назад"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Center"
+                Click="BackButton_Click"/>
+
+        <Button Name="DeleteButton"
+                Grid.Row="3"
+                Content="Удалить"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Visibility="Collapsed"
+                Click="DeleteButton_Click"/>
+
+        <Button Name="SaveButton"
+                Grid.Row="3"
+                Content="Сохранить"
+                HorizontalAlignment="Right"
+                VerticalAlignment="Center"
+                Click="SaveButton_Click"/>
+    </Grid>
+</Window>

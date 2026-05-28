@@ -1,0 +1,34 @@
+﻿<Window x:Class="Rubkin13.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Rubkin13"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Style="{StaticResource Windows}"
+        Title="Авторизация"
+        Height="600"
+        Width="600">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center"
+                    VerticalAlignment="Center">
+            <TextBlock Text="Авторизация"
+                       Margin="40 10"/>
+            <TextBox Name="LoginTextBox"
+                     Margin="0 10"/>
+            <PasswordBox Name="PasswordBox"
+                         Margin="0 10"/>
+            <Button Name="LoginButton"
+                    Content="Войти"
+                    Margin="0 10"
+                    Click="LoginButton_Click"/>
+            <TextBlock Name="GhostButton"
+                       Text="Войти как гость"
+                       Foreground="Blue"
+                       HorizontalAlignment="Center"
+                       FontSize="15"
+                       MouseDown="GhostButton_MouseDown"/>
+        </StackPanel>
+    </Grid>
+</Window>
